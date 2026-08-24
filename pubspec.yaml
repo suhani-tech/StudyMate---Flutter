@@ -1,0 +1,37 @@
+name: study_mate
+description: "StudyMate - Smart Study Planner. A Flutter UI prototype (frontend only)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Cupertino-style icons (bundled by default with Flutter projects)
+  cupertino_icons: ^1.0.6
+
+  # Google Fonts is used for the Poppins typography seen throughout
+  # the wireframes. No API key or network setup required — fonts are
+  # bundled with the package.
+  google_fonts: ^6.2.1
+
+  # Week 4: used to make async HTTP GET requests to the ZenQuotes public
+  # API (lib/services/quote_service.dart) for the "Daily Motivation" card.
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Uncomment and add files below if you place custom illustrations
+  # or icons inside assets/images (not required for this prototype,
+  # which uses Material icons + CSS-style shapes instead of images).
+  # assets:
+  #   - assets/images/
